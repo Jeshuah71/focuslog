@@ -1,0 +1,14 @@
+[project]
+name = "focuslog"
+version = "0.1.0"
+description = "A tiny CLI time tracker that stores sessions in SQLite."
+requires-python = ">=3.10"
+readme = "README.md"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+focuslog = "focuslog.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
